@@ -1,14 +1,24 @@
-Welcome to the pdt-django-example wiki!
+# Welcome to the pdt-django-example wiki!
 
-Explain why
+# Explain what 
 
-Explain what 
+(I still need an idea for the example application through kafka, maybe the following 
+## realtime data
+  * cars
+  * trains
+  * ships
+  * airplanes
 
-Explain how
+# Explain why
 
- optional dependencies:
+Software nog
 
- Methodology
-  https://github.com/chris-short/DevOps-README.md
+# Explain how
+
+## optional dependencies:
+
+## methodology
+  
+ * https://github.com/chris-short/DevOps-README.md
 
 
