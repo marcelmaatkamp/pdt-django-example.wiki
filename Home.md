@@ -2,7 +2,8 @@
 
 # Explain what 
 
-(I still need an idea for the example application through kafka, maybe the following 
+Software lives no longer alone, it lives an ever changing environment.
+
 ## realtime data
   * cars
   * trains
@@ -11,14 +12,18 @@
 
 # Explain why
 
-Software nog
-
 # Explain how
 
-## optional dependencies:
-
-## methodology
-  
+### methodologies and patterns
  * https://github.com/chris-short/DevOps-README.md
+ * https://microservices.io/patterns/microservices.html
+
+## dependencies
+ * kafka
+ * graylog
+
+## optional dependencies
+
+
 
 
