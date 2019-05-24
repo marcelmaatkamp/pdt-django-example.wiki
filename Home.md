@@ -19,7 +19,12 @@ The application itself is in that sense 'just an example' but to make it a bit m
  * ships
  * airplanes
  * steemit
- * network bro
+ * network 
+  * tcpdump json
+  * bro
+  * wifi
+   * proximity
+  * lan
  * tor
 
 And if time permits it could also display it as an Android Application with NativeScript connecting to an (graphql/rest) interface of this application.
