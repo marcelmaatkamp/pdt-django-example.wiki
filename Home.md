@@ -14,10 +14,13 @@ This will be an example on how to incorporate
 The application itself is in that sense 'just an example' but to make it a bit more fun maybe  it could display 
 
 ## realtime data
-  * cars
-  * trains
-  * ships
-  * airplanes
+ * cars
+ * trains
+ * ships
+ * airplanes
+ * steemit
+ * network bro
+ * tor
 
 And if time permits it could also display it as an Android Application with NativeScript connecting to an (graphql/rest) interface of this application.
 
