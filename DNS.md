@@ -17,6 +17,8 @@ https://zeit.co/blog/automatic-ssl-with-now-lets-encrypt
 https://www.askapache.com/net/free-dns-services/
 https://www.thefreecountry.com/webmaster/freedns.shtml
 
+nip dot io, sslip dot io, lvh dot me, etc.
+
 https://moss.sh/free-wildcard-dns-services/
   * xip.io	Yes		PowerDNS	
   * nip.io	Yes		PowerDNS	
