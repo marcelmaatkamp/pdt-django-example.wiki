@@ -1,6 +1,7 @@
 Documentation
 https://www.reddit.com/r/dns/
 https://support.openprovider.eu/hc/en-us/articles/216648808-DNS-Records
+https://danielmiessler.com/study/dns/
 
 Software
 https://github.com/joohoi/acme-dns
@@ -8,6 +9,8 @@ https://github.com/joohoi/acme-dns
 Wildcard dns
 
 https://lokal.network/
+https://local.gd/
+
 https://www.reddit.com/r/devops/comments/ajnyg1/eli5_wildcard_dns_how_exactly_do_i_use_this/
 
 https://codotvu.co/
