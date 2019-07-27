@@ -50,6 +50,11 @@ Software lives no longer alone, it lives an ever changing environment.
 
 ## optional dependencies
 
-
+# TODO
+ - secrets  
+  - vault
+  - mozilla sops
+ - gitlab
+  - proxy git
 
 
