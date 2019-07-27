@@ -1,0 +1,15 @@
+https://lokal.network/
+https://www.reddit.com/r/devops/comments/ajnyg1/eli5_wildcard_dns_how_exactly_do_i_use_this/
+
+https://codotvu.co/
+https://community.letsencrypt.org/t/dns-providers-who-easily-integrate-with-lets-encrypt-dns-validation/86438
+https://zerossl.com/ssl-faq.html
+https://zeit.co/blog/automatic-ssl-with-now-lets-encrypt
+
+https://moss.sh/free-wildcard-dns-services/
+  * xip.io	Yes		PowerDNS	
+  * nip.io	Yes		PowerDNS	
+  * sslip.io	Yes	Yes	PowerDNS	White Label
+  * ip6.name		Yes	Unknown	
+  * hipio	Yes		Standalone	Self-hosted
+
