@@ -19,6 +19,7 @@ https://zerossl.com/ssl-faq.html
 https://zeit.co/blog/automatic-ssl-with-now-lets-encrypt
 https://www.askapache.com/net/free-dns-services/
 https://www.thefreecountry.com/webmaster/freedns.shtml
+https://www.netlify.com/pricing/
 
 nip dot io, sslip dot io, lvh dot me, etc.
 
