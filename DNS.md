@@ -1,3 +1,11 @@
+Documentation
+https://www.reddit.com/r/dns/
+
+Software
+https://github.com/joohoi/acme-dns
+
+Wildcard dns
+
 https://lokal.network/
 https://www.reddit.com/r/devops/comments/ajnyg1/eli5_wildcard_dns_how_exactly_do_i_use_this/
 
@@ -5,6 +13,7 @@ https://codotvu.co/
 https://community.letsencrypt.org/t/dns-providers-who-easily-integrate-with-lets-encrypt-dns-validation/86438
 https://zerossl.com/ssl-faq.html
 https://zeit.co/blog/automatic-ssl-with-now-lets-encrypt
+https://www.askapache.com/net/free-dns-services/
 
 https://moss.sh/free-wildcard-dns-services/
   * xip.io	Yes		PowerDNS	
