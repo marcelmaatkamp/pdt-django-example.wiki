@@ -1,5 +1,6 @@
 Documentation
 https://www.reddit.com/r/dns/
+https://support.openprovider.eu/hc/en-us/articles/216648808-DNS-Records
 
 Software
 https://github.com/joohoi/acme-dns
@@ -14,6 +15,7 @@ https://community.letsencrypt.org/t/dns-providers-who-easily-integrate-with-lets
 https://zerossl.com/ssl-faq.html
 https://zeit.co/blog/automatic-ssl-with-now-lets-encrypt
 https://www.askapache.com/net/free-dns-services/
+https://www.thefreecountry.com/webmaster/freedns.shtml
 
 https://moss.sh/free-wildcard-dns-services/
   * xip.io	Yes		PowerDNS	
