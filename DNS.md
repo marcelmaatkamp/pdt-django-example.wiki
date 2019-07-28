@@ -10,6 +10,7 @@ https://github.com/mschwager/fierce
 
 https://github.com/blark/aiodnsbrute
 
+https://www.cloudns.net/
 
 https://www.reddit.com/r/selfhosted/comments/cfq54g/whatre_you_using_for_hostnames/
 
