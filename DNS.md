@@ -2,11 +2,15 @@ Documentation
 https://www.reddit.com/r/dns/
 https://support.openprovider.eu/hc/en-us/articles/216648808-DNS-Records
 https://danielmiessler.com/study/dns/
+https://support.cloudflare.com/hc/en-us/articles/115003687931-Warning-about-exposing-your-origin-IP-address-via-DNS-records
 
 Software
 https://github.com/joohoi/acme-dns
 
 Wildcard dns
+https://github.com/alexellis/inlets
+https://news.ycombinator.com/item?id=20012687
+https://www.nextdns.io/
 
 https://lokal.network/
 https://local.gd/
