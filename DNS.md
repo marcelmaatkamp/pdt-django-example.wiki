@@ -5,7 +5,10 @@ https://danielmiessler.com/study/dns/
 https://support.cloudflare.com/hc/en-us/articles/115003687931-Warning-about-exposing-your-origin-IP-address-via-DNS-records
 
 https://github.com/mschwager/fierce
+
 *Fierce is a semi-lightweight scanner that helps locate non-contiguous IP space and hostnames against specified domains. It's really meant as a pre-cursor to nmap, unicornscan, nessus, nikto, etc, since all of those require that you already know what IP space you are looking for. This does not perform exploitation and does not scan the whole internet indiscriminately. It is meant specifically to locate likely targets both inside and outside a corporate network. Because it uses DNS primarily you will often find mis-configured networks that leak internal address space. That's especially useful in targeted malware.*
+
+https://www.reddit.com/r/selfhosted/comments/cfq54g/whatre_you_using_for_hostnames/
 
 Software
 https://github.com/joohoi/acme-dns
